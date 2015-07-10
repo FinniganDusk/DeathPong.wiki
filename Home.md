@@ -1,6 +1,6 @@
 # Welcome to the DeathPong wiki!
 
-Inception
+[Inception] (Inception)
 
 No holds bar ideas
 
